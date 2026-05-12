@@ -1,0 +1,5 @@
+Method,delta,gamma,vega,theta,rho,delta_se
+Bump-and-Revalue,0.636745,0.01876,37.524004,-6.416906,53.232481,
+Analytical,0.636831,0.018762,37.524035,-6.414028,53.232482,
+Pathwise MC,0.635805,n/a,n/a,n/a,n/a,0.00129
+Likelihood Ratio MC,0.629607,n/a,n/a,n/a,n/a,0.003269
